@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ניהול פעילויות - מקום ביער</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">מקום ביער</div>
+    <nav>
+      <a href="index.html">בית</a>
+      <a href="activities.html">פעילויות</a>
+      <a href="community.html" id="registerLink">הרשמה</a>
+      <a href="login.html" id="loginLink">התחברות</a>
+      <a href="#" id="logoutLink" style="display:none;">התנתקות</a>
+      <a href="admin.html" id="adminLink" style="display:none;">ניהול</a>
+    </nav>
+  </header>
+
+  <main class="admin-section">
+    <h1>ניהול פעילויות ולו"ז</h1>
+
+    <form id="activityForm">
+      <input type="text" id="activityName" placeholder="שם הפעילות" required>
+      <input type="date" id="activityDate" required>
+      <input type="time" id="activityTime" required>
+      <input type="number" id="activityCapacity" min="1" placeholder="מספר מקומות" required>
+      <textarea id="activityDescription" placeholder="תיאור קצר של הפעילות" required></textarea>
+      <button type="submit">הוספת פעילות</button>
+    </form>
+
+    <h2>פעילויות קיימות</h2>
+    <div id="adminActivitiesList"></div>
+  </main>
+
+  <script src="js/admin.js"></script>
+  <script src="js/admin-permission.js"></script>
+  <script src="js/permissions.js"></script>
+</body>
+</html>

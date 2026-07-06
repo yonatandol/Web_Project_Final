@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הצטרפות לקהילה - מקום ביער</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">מקום ביער</div>
+    <nav>
+      <a href="index.html">בית</a>
+      <a href="activities.html">פעילויות</a>
+      <a href="community.html" id="registerLink">הרשמה</a>
+      <a href="login.html" id="loginLink">התחברות</a>
+      <a href="#" id="logoutLink" style="display:none;">התנתקות</a>
+      <a href="admin.html" id="adminLink" style="display:none;">ניהול</a>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <h1>הצטרפות לקהילה</h1>
+    <form id="communityForm">
+      <label>שם מלא:</label>
+      <input type="text" id="fullName" required>
+
+      <label>אימייל:</label>
+      <input type="email" id="email" placeholder="example@gmail.com" required>
+
+      <label>טלפון:</label>
+      <input type="text" id="phone" required>
+
+      <label>תאריך לידה:</label>
+      <input type="date" id="birthDate" lang="he" dir="rtl" required>
+
+      <label>עיר מגורים:</label>
+      <select id="city" required>
+        <option value="">בחרו עיר מגורים</option>
+        <option value="אבו גוש">אבו גוש</option>
+        <option value="אבו סנאן">אבו סנאן</option>
+        <option value="אופקים">אופקים</option>
+        <option value="אור יהודה">אור יהודה</option>
+        <option value="אור עקיבא">אור עקיבא</option>
+        <option value="אילת">אילת</option>
+        <option value="אלעד">אלעד</option>
+        <option value="אריאל">אריאל</option>
+        <option value="אשדוד">אשדוד</option>
+        <option value="אשקלון">אשקלון</option>
+        <option value="באר יעקב">באר יעקב</option>
+        <option value="באר שבע">באר שבע</option>
+        <option value="בית שאן">בית שאן</option>
+        <option value="בית שמש">בית שמש</option>
+        <option value="ביתר עילית">ביתר עילית</option>
+        <option value="בני ברק">בני ברק</option>
+        <option value="בנימינה-גבעת עדה">בנימינה-גבעת עדה</option>
+        <option value="בת ים">בת ים</option>
+        <option value="גבעת שמואל">גבעת שמואל</option>
+        <option value="גבעתיים">גבעתיים</option>
+        <option value="גדרה">גדרה</option>
+        <option value="גן יבנה">גן יבנה</option>
+        <option value="דימונה">דימונה</option>
+        <option value="הוד השרון">הוד השרון</option>
+        <option value="הרצליה">הרצליה</option>
+        <option value="זכרון יעקב">זכרון יעקב</option>
+        <option value="חדרה">חדרה</option>
+        <option value="חולון">חולון</option>
+        <option value="חיפה">חיפה</option>
+        <option value="טבריה">טבריה</option>
+        <option value="טייבה">טייבה</option>
+        <option value="טירה">טירה</option>
+        <option value="טירת כרמל">טירת כרמל</option>
+        <option value="יבנה">יבנה</option>
+        <option value="יהוד-מונוסון">יהוד-מונוסון</option>
+        <option value="יקנעם עילית">יקנעם עילית</option>
+        <option value="ירוחם">ירוחם</option>
+        <option value="ירושלים">ירושלים</option>
+        <option value="כפר יונה">כפר יונה</option>
+        <option value="כפר סבא">כפר סבא</option>
+        <option value="כפר קאסם">כפר קאסם</option>
+        <option value="כרמיאל">כרמיאל</option>
+        <option value="לוד">לוד</option>
+        <option value="מגדל העמק">מגדל העמק</option>
+        <option value="מודיעין-מכבים-רעות">מודיעין-מכבים-רעות</option>
+        <option value="מודיעין עילית">מודיעין עילית</option>
+        <option value="מעלה אדומים">מעלה אדומים</option>
+        <option value="מעלות-תרשיחא">מעלות-תרשיחא</option>
+        <option value="מצפה רמון">מצפה רמון</option>
+        <option value="נהריה">נהריה</option>
+        <option value="נס ציונה">נס ציונה</option>
+        <option value="נצרת">נצרת</option>
+        <option value="נוף הגליל">נוף הגליל</option>
+        <option value="נשר">נשר</option>
+        <option value="נתיבות">נתיבות</option>
+        <option value="נתניה">נתניה</option>
+        <option value="סח'נין">סח'נין</option>
+        <option value="עכו">עכו</option>
+        <option value="עפולה">עפולה</option>
+        <option value="ערד">ערד</option>
+        <option value="פתח תקווה">פתח תקווה</option>
+        <option value="צפת">צפת</option>
+        <option value="קדימה-צורן">קדימה-צורן</option>
+        <option value="קריית אונו">קריית אונו</option>
+        <option value="קריית אתא">קריית אתא</option>
+        <option value="קריית ביאליק">קריית ביאליק</option>
+        <option value="קריית גת">קריית גת</option>
+        <option value="קריית ים">קריית ים</option>
+        <option value="קריית מוצקין">קריית מוצקין</option>
+        <option value="קריית מלאכי">קריית מלאכי</option>
+        <option value="קריית שמונה">קריית שמונה</option>
+        <option value="ראש העין">ראש העין</option>
+        <option value="ראשון לציון">ראשון לציון</option>
+        <option value="רחובות">רחובות</option>
+        <option value="רמלה">רמלה</option>
+        <option value="רמת גן">רמת גן</option>
+        <option value="רמת השרון">רמת השרון</option>
+        <option value="רעננה">רעננה</option>
+        <option value="שדרות">שדרות</option>
+        <option value="שוהם">שוהם</option>
+        <option value="תל אביב-יפו">תל אביב-יפו</option>
+      </select>
+
+      <label>סיסמה:</label>
+      <input type="password" id="password" minlength="6" required>
+
+      <label>אישור סיסמה:</label>
+      <input type="password" id="confirmPassword" minlength="6" required>
+
+      <label>שם הילד/ה:</label>
+      <input type="text" id="childName" required>
+
+      <label>שיוך:</label>
+      <select id="affiliation" required>
+        <option value="">בחרו...</option>
+        <option value="צה&quot;ל">צה"ל</option>
+        <option value="נפגעי פעולות איבה">נפגעי פעולות איבה</option>
+      </select>
+
+      <label>תאריך נפילה:</label>
+      <input type="date" id="lossDate" lang="he" dir="rtl" required>
+
+      <button type="submit">שליחה</button>
+      <p id="formMessage" class="form-message"></p>
+    </form>
+
+    <section class="community-board" id="communityBoard" style="display:none;">
+      <h2>לוח הודעות קהילתי</h2>
+      <form id="postForm" class="compact-form">
+        <label>סוג הודעה:</label>
+        <select id="postType" required>
+          <option value="">בחרו...</option>
+          <option value="שאלה">שאלה</option>
+          <option value="עדכון">עדכון</option>
+          <option value="בקשה">בקשה</option>
+          <option value="מציאה/אבידה">מציאה/אבידה</option>
+        </select>
+
+        <label>הודעה קצרה:</label>
+        <textarea id="postText" maxlength="220" required></textarea>
+
+        <button type="submit">פרסום הודעה</button>
+        <p id="postMessage" class="form-message"></p>
+      </form>
+      <div id="postsList" class="posts-list"></div>
+    </section>
+  </main>
+
+  <script src="js/forms.js"></script>
+  <script src="js/permissions.js"></script>
+</body>
+</html>

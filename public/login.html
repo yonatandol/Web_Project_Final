@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>התחברות - מקום ביער</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<body>
+  <header>
+ <div class="logo">
+  מקום ביער
+</div>
+    <nav>
+  <a href="index.html">בית</a>
+  <a href="activities.html">פעילויות</a>
+  <a href="community.html">הצטרפות לקהילה</a>
+
+  <a href="login.html" id="loginLink">התחברות</a>
+  <a href="#" id="logoutLink" style="display:none;">התנתקות</a>
+  <a href="admin.html" id="adminLink" style="display:none;">ניהול</a>
+</nav>
+  </header>
+
+  <main class="form-page">
+    <h1>התחברות</h1>
+    <form id="loginForm">
+      <label>אימייל:</label>
+      <input type="email" id="email" required>
+      <label>סיסמה:</label>
+      <input type="password" id="password" minlength="6" required>
+      <button type="submit">התחבר</button>
+      <p id="loginMessage"></p>
+    </form>
+  </main>
+
+  <script src="js/forms.js"></script>
+  <script src="js/permissions.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "makom-bayaar-server",
+  "version": "1.0.0",
+  "description": "Community activities website with Node.js, Express, and SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "session-file-store": "^1.5.0",
+    "sqlite3": "^5.1.7"
+  }
+}
